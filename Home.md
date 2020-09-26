@@ -1,1 +1,3 @@
-Welcome to the Nucleus wiki!
+Welcome to the .Nucleus wiki!
+
+[About](About)
